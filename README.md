@@ -1,16 +1,40 @@
-## Hi there 👋
+Hi, I'm Shreyash 👋
 
-<!--
-**spark217/spark217** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Electronics & Telecommunication Engineering Student
 
-Here are some ideas to get you started:
+Currently Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• AI Automation
+• Machine Learning
+• Embedded Systems
+
+Current Focus
+
+- AI Agents
+- n8n Automation
+- ML for Electronics
+- Raspberry Pi
+- ESP32
+
+Current Projects
+
+• AI Workflow Collection
+• ML Electronics Toolkit
+• Internship Projects
+
+Tech Stack
+
+Python
+C
+Java
+SQL
+ESP32
+Raspberry Pi
+n8n
+Git
+Docker
+
+Goals 2026
+
+- Build 10 AI Projects
+- Contribute to Open Source
